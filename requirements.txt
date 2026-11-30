@@ -1,8 +1,8 @@
-fastapi==0.128.8
-posthog==6.9.3
+fastapi==0.165.0
+posthog==8.1.0
 prometheus-client==0.26.0
-pydantic==2.13.5
-sentry-sdk==2.71.0
+pydantic==2.14.4
+sentry-sdk==3.0.0
 typing-extensions==4.16.0
-python-json-logger==4.0.0
-uvicorn==0.39.0
+python-json-logger==4.2.0
+uvicorn==0.54.0
